@@ -1,0 +1,11 @@
+@font-face {
+  font-family: 'KFGQ';
+  src: url('/assets/fonts/kfgq.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'QPC Hafs';
+  src: url('/assets/fonts/qpc-hafs.woff2') format('woff2');
+  font-display: swap;
+}

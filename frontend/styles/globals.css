@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('/assets/fonts/fonts.css');
+
+:root {
+  --color-primary: 112 39% 36%;
+  --color-primary-background: 0 0% 100%;
+  --color-primary-foreground: 0 0% 100%;
+  --color-secondary-background: 0 0% 96%;
+  --color-card-background: 0 0% 100%;
+  --color-card-shade: 180 4% 97%;
+  --color-subtitle: 160 7% 51%;
+  --color-subtitle-secondary: 154 9% 39%;
+  --color-pure: 100 2% 21%;
+  --color-icon: 160 7% 51%;
+  --color-border: 0 0% 95%;
+
+  --top-nav-size: 60px;
+  --side-nav-size: 60px;
+  --left-sidebar-size: 334px;
+  --right-sidebar-size: 334px;
+}
+
+.dark {
+  --color-primary: 112 39% 36%;
+  --color-primary-background: 0 0% 5%;
+  --color-primary-foreground: 0 0% 100%;
+  --color-secondary-background: 0 0% 9%;
+  --color-card-background: 0 0% 7%;
+  --color-card-shade: 0 0% 11%;
+  --color-subtitle: 150 2% 48%;
+  --color-subtitle-secondary: 150 2% 48%;
+  --color-pure: 0 0% 77%;
+  --color-icon: 150 2% 57%;
+  --color-border: 0 0% 13%;
+}
+
+html, body {
+  background-color: hsl(var(--color-primary-background));
+  color: hsl(var(--color-pure));
+}
+
+@media (min-width: 1024px) {
+  .quran-sidebar {
+    top: var(--top-nav-size);
+    height: calc(100vh - var(--top-nav-size));
+    transition: top 200ms ease, height 200ms ease;
+  }
+  .nav-hidden .quran-sidebar {
+    top: 0;
+    height: 100vh;
+  }
+}
+
+body {
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: hsl(var(--color-border));
+  border-radius: 3px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--color-subtitle));
+}
+
+input[type="range"].quran-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: hsl(var(--color-border));
+  border-radius: 2px;
+  outline: none;
+}
+input[type="range"].quran-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  background: hsl(var(--color-primary));
+  border-radius: 50%;
+  cursor: pointer;
+}
+input[type="range"].quran-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  background: hsl(var(--color-primary));
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
